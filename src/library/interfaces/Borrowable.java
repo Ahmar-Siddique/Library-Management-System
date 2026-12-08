@@ -3,12 +3,12 @@ package library.interfaces;
 public interface Borrowable{
 
 	int MAX_BORROW_DAYS=14;
-	void borrow;
+	void borrow();
 	void returnItem();
 	boolean isAvailable();
 
 	default String borrowingInfo(){
-		return "Maximum borrowing period: ": MAX_BORROW_DAYS + " days";
+		return "Maximum borrowing period: "+ MAX_BORROW_DAYS + " days";
 
 	}
 

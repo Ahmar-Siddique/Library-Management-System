@@ -8,9 +8,7 @@ public abstract class LibraryItem{
 	private boolean available;
 	
 	public LibraryItem(){
-		this.id=0;
-		this.title="Untitled";
-		this.available=true;
+		this(0, "Untitled");
 
 
 	}
